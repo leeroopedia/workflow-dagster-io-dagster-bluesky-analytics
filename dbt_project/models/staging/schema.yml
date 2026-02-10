@@ -1,0 +1,7 @@
+version: 2
+
+models:
+  - name: stg_profiles
+    description: "Staging model for Bluesky user profiles from starter pack snapshots"
+  - name: stg_feed_snapshots
+    description: "Staging model for Bluesky feed post data from actor feed snapshots"

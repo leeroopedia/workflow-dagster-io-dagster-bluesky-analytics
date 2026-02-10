@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: all_profiles
+    description: "Aggregated profile data with engagement metrics and percentile rankings"
+    columns:
+      - name: profile_handle
+        data_tests:
+          - unique
+          - not_null
+  - name: latest_feed
+    description: "Latest feed posts per actor with engagement data and embedded content"
+  - name: activity_over_time
+    description: "Daily aggregated activity metrics: posts, likes, comments, quotes"
+  - name: top_daily_posts
+    description: "Top 10 posts per day ranked by engagement score"
+  - name: top_external_links
+    description: "Top shared external content grouped by type (YouTube, GitHub, News, etc.)"
+  - name: calendar
+    description: "Date dimension table for time-based analysis in BI tools"

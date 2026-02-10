@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dagster
+/storage/
+/logs/
+/schedules/
+/history/
+*.db
+atproto-session.txt
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/*.duckdb
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
